@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#14561f">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2314561f'/%3E%3Cpath d='M32 50C20 44 16 30 20 18c12 2 20 12 12 32z' fill='%234a8a1c'/%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Fresh Basket","description":"Farm-fresh oyster mushrooms and vegetables","address":{"@type":"PostalAddress","addressLocality":"Theni","addressRegion":"Tamil Nadu","addressCountry":"IN"},"email":"freshbaskets.orders@gmail.com","telephone":["+919965997093"]}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Fresh Basket","description":"Farm-fresh oyster mushrooms and vegetables","address":{"@type":"PostalAddress","addressLocality":"Theni","addressRegion":"Tamil Nadu","addressCountry":"IN"},"email":"freshbaskets.orders@gmail.com","telephone":["+919965997093","+919994006891"]}
 </script>
 <style>
 :root{
@@ -18,11 +18,11 @@
   --tomato:#d4180f;
   --carrot:#f59a0b;
   --gold:#e0900f;
-  --cream:#fcfaf3;
-  --card:#ffffff;
+  --cream:#fef9f3;
+  --card:#fef9f3;
   --ink:#1c2a1d;
   --muted:#5b6b5c;
-  --line:#e6e2d3;
+  --line:#e9dfcf;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -39,10 +39,10 @@ h2{font-size:clamp(1.6rem,3.2vw,2.2rem);margin-bottom:.4rem}
 section{padding:72px 0}
 
 /* header */
-header{position:sticky;top:0;z-index:50;background:rgba(252,250,243,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:50;background:rgba(254,249,243,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;padding:10px 0;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand img,.brand svg{width:46px;height:46px;object-fit:contain}
+.brand img,.brand svg{width:50px;height:50px;object-fit:contain}
 .brand span{font-family:Georgia,serif;font-weight:700;font-size:1.25rem;color:var(--green-dark);letter-spacing:.02em}
 nav ul{display:flex;gap:22px;list-style:none;align-items:center}
 nav a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--green-dark)}
@@ -69,9 +69,9 @@ nav a:hover{color:var(--tomato)}
 .hero p.lead{font-size:1.12rem;color:var(--muted);max-width:52ch}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
 .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-.badge{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600;color:var(--green)}
-.hero-art{background:#fff;border:1px solid var(--line);border-radius:28px;padding:28px;box-shadow:0 20px 50px rgba(20,86,31,.10);text-align:center}
-.hero-art img{margin:auto;max-height:380px;object-fit:contain}
+.badge{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600;color:var(--green)}
+.hero-art{text-align:center;background:none;border:0;box-shadow:none;padding:0}
+.hero-art img{margin:auto;max-height:420px;width:100%;object-fit:contain;filter:drop-shadow(0 18px 24px rgba(20,86,31,.15))}
 .hero-art .fallback{display:none}
 
 /* products */
@@ -86,22 +86,22 @@ nav a:hover{color:var(--tomato)}
 .price{font-weight:800;color:var(--tomato);font-size:1.05rem}
 .qty{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .stepper{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
-.stepper button{width:38px;height:38px;border:0;background:#f4f1e4;font-size:1.2rem;font-weight:700;color:var(--green-dark);cursor:pointer}
+.stepper button{width:38px;height:38px;border:0;background:#f3e9d8;font-size:1.2rem;font-weight:700;color:var(--green-dark);cursor:pointer}
 .stepper button:hover{background:var(--carrot);color:#fff}
-.stepper input{width:36px;text-align:center;border:0;font:inherit;font-weight:700;background:#fff}
+.stepper input{width:36px;text-align:center;border:0;font:inherit;font-weight:700;background:var(--card)}
 .unit{font-size:.85rem;color:var(--muted);white-space:nowrap}
 
 /* order */
-.order{background:linear-gradient(180deg,#f3f1e2,var(--cream))}
+.order{background:linear-gradient(180deg,#f6eee1,var(--cream))}
 .order-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:24px}
-.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
 .panel h3{margin-bottom:12px;font-size:1.25rem}
 #cartList{list-style:none;display:grid;gap:8px;min-height:60px}
-#cartList li{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;background:var(--cream);border-radius:12px;font-size:.95rem}
+#cartList li{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;background:#f6eee1;border-radius:12px;font-size:.95rem}
 #cartList .empty{color:var(--muted);background:none;padding:0}
 .total{display:flex;justify-content:space-between;font-weight:800;margin-top:12px;color:var(--green-dark)}
 label{display:block;font-weight:600;font-size:.9rem;margin:12px 0 4px}
-input[type=text],input[type=tel],input[type=email],textarea,select{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:#fff}
+input[type=text],input[type=tel],input[type=email],textarea,select{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font:inherit;background:var(--card)}
 input:focus,textarea:focus,select:focus{outline:2px solid var(--carrot);border-color:var(--carrot)}
 textarea{resize:vertical;min-height:80px}
 .actions{display:grid;gap:10px;margin-top:18px}
@@ -110,7 +110,7 @@ textarea{resize:vertical;min-height:80px}
 
 /* why */
 .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:24px}
-.why{background:#fff;border:1px solid var(--line);border-top:4px solid var(--leaf);border-radius:16px;padding:22px}
+.why{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--leaf);border-radius:16px;padding:22px}
 .why:nth-child(2){border-top-color:var(--carrot)}
 .why:nth-child(3){border-top-color:var(--tomato)}
 .why:nth-child(4){border-top-color:var(--green-dark)}
@@ -145,7 +145,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 @media(max-width:860px){
   .hero-grid,.order-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
-  .hero-art{order:-1}
+  .hero-art{text-align:center;background:none;border:0;box-shadow:none;padding:0}
   .menu-btn{display:block}
   nav ul{display:none;position:absolute;left:0;right:0;top:100%;background:var(--cream);flex-direction:column;padding:16px 4%;border-bottom:1px solid var(--line);gap:14px;align-items:flex-start}
   nav ul.open{display:flex}
@@ -293,7 +293,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <span class="eyebrow">Get in touch</span>
       <h2>Talk to Fresh Basket</h2>
       <ul>
-        <li><span class="ic">&#128222;</span><div><a href="tel:+919965997093">99659 97093</a><br><a id="phone2Link" href="#">Second number</a></div></li>
+        <li><span class="ic">&#128222;</span><div><a id="phone1Link" href="#">Phone 1</a><br><a id="phone2Link" href="#">Phone 2</a></div></li>
         <li><span class="ic">&#9993;</span><div><a href="mailto:freshbaskets.orders@gmail.com">freshbaskets.orders@gmail.com</a></div></li>
         <li><span class="ic">&#128205;</span><div>Theni, Tamil Nadu, India</div></li>
       </ul>
@@ -321,10 +321,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 <script>
 /* ============ EDIT THIS SECTION ONLY ============ */
 const CONFIG = {
-  // WhatsApp number that receives orders: country code 91 + 10 digit number, no + or spaces.
-  whatsapp: "919965997093",
-  // Second contact number (10 digits). The number you gave had 11 digits, please confirm it.
+  // Phone numbers: 10 digits each, no spaces.
+  phone1: "9965997093",
   phone2: "9994006891",
+  // WhatsApp number that receives orders: 91 + 10 digit number.
+  whatsapp: "919965997093",
   email: "freshbaskets.orders@gmail.com"
 };
 
@@ -347,9 +348,12 @@ const money = n => "₹" + n.toLocaleString("en-IN");
 document.getElementById("yr").textContent = new Date().getFullYear();
 
 /* contact links */
-$("#callBtn").href = "tel:+91" + CONFIG.phone2.slice(-10);
-$("#phone2Link").href = "tel:+91" + CONFIG.phone2.slice(-10);
-$("#phone2Link").textContent = CONFIG.phone2.slice(0,5) + " " + CONFIG.phone2.slice(5);
+["phone1","phone2"].forEach(k => {
+  const n = CONFIG[k].slice(-10), a = $("#" + k + "Link");
+  a.href = "tel:+91" + n;
+  a.textContent = n.slice(0,5) + " " + n.slice(5);
+});
+$("#callBtn").href = "tel:+91" + CONFIG.phone1.slice(-10);
 const waBase = "https://wa.me/" + CONFIG.whatsapp;
 $("#waDirect").href = waBase + "?text=" + encodeURIComponent("Hello Fresh Basket, I would like to place an order.");
 $("#fab").href = $("#waDirect").href;
